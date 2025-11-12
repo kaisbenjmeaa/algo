@@ -1,0 +1,27 @@
+ALGORITHM algorithm_name
+VAR
+    stal : CHAR;
+    cc : INTEGER := 0;
+    cw : INTEGER := 1;
+    cv : INTEGER := 0;
+BEGIN
+    REPEAT
+    Write("give a char");
+    Read(stal);
+
+    cc := cc + 1;
+
+    IF (stal = ' ') THEN
+        cw = cw + 1;
+    END_IF
+
+    IF (stal = 'a' or stal = 'e' or stal = 'u' or stal = 'i' or stal = 'y' or stal = 'A' or stal = 'E' or stal = 'U' or stal = 'I' or stal = 'Y') THEN
+        cv := cv + 1;
+    END_IF
+
+    UNTIL (stal = '.')
+
+    Write("number of char :", cc)
+    Write("number of words :", cw)
+    Write("number of vowles :", cv)
+END
